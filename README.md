@@ -25,6 +25,12 @@ https://github.com/jdcondie/content-engine-plugin
 3. Sync → Install
 4. Open a Cowork chat. Type `/` to see the slash commands.
 
+## Going further
+
+These 6 skills are the free tier. The paid **Writing Core Pack** ($97) goes deeper on the craft layer: audience research, copy strategy foundation, hook generation, sales letter writing and reverse-engineering, and a direct-response copy audit.
+
+More at [jaycondie.com](https://jaycondie.com).
+
 ## License
 
 MIT.
